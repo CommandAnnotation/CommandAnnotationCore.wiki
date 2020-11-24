@@ -1,0 +1,30 @@
+# CommandAnnotation 위키에 오신 것을 환영합니다.!
+
+해당 위키에는 해당 라이브러리를 사용하기 위한 기본적인 사용법이 적혀있습니다.<br>
+색인들을 통해 원하는 기능을 찾아보세요.
+
+
+### 기본 튜토리얼
+<b> 명령어 등록하기 </b> <br>
+<b> 자동 완성 등록하기 </b> <br>
+<b> 예외 처리하기 </b> <br>
+<b> 권한 처리하기 </b> <br>
+<b> 플레이어 전용 / 콘솔 전용 명령어 만들기 </b> <br>
+<b> 메서드 마크 </b> <br>
+<b> 메서드 리다이렉션 </b> <br>
+<br>
+
+### 어노테이션 설명
+<b> @MinecraftCommand / @$_ </b> <br>
+<b> @AutoComplete </b> <br>
+<b> @AutoCompleteProvider </b> <br>
+<b> @ApplyClass </b> <br>
+<b> @ApplyGlobal </b> <br>
+<b> @Mark </b> <br>
+<b> @Redirect </b> <br>
+<b> @ExceptHandler </b> <br>
+<b> @NonPlayerOnly <i>(WIP) </b> <br>
+<b> @PlayerOnly <i>(WIP) </b> <br>
+<b> @OperatorOnly <i>(WIP) </b> <br>
+<b> @PermissionHandler <i>(WIP) </b> <br>
+<b> @PermissionFallback <i>(WIP) </b> <br>
