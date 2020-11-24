@@ -5,7 +5,7 @@
 
 
 ### 기본 튜토리얼
-<b> 명령어 등록하기 </b> <br>
+<b> [명령어 등록하기](https://github.com/milkyway0308/CommandAnnotation/wiki/%EB%AA%85%EB%A0%B9%EC%96%B4-%EB%93%B1%EB%A1%9D%ED%95%98%EA%B8%B0) </b> <br>
 <b> 자동 완성 등록하기 </b> <br>
 <b> 예외 처리하기 </b> <br>
 <b> 권한 처리하기 </b> <br>
