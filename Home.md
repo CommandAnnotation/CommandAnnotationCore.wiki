@@ -7,7 +7,7 @@
 ### 기본 튜토리얼
 <b> [명령어 등록하기](https://github.com/milkyway0308/CommandAnnotation/wiki/%EB%AA%85%EB%A0%B9%EC%96%B4-%EB%93%B1%EB%A1%9D%ED%95%98%EA%B8%B0) </b> <br>
 <b> [자동 완성 등록하기](https://github.com/milkyway0308/CommandAnnotation/wiki/%EC%9E%90%EB%8F%99-%EC%99%84%EC%84%B1-%EB%93%B1%EB%A1%9D%ED%95%98%EA%B8%B0) </b> <br>
-<b> 예외 처리하기 </b> <br>
+<b> [예외 처리하기](https://github.com/milkyway0308/CommandAnnotation/wiki/%EC%98%88%EC%99%B8-%EC%B2%98%EB%A6%AC%ED%95%98%EA%B8%B0) </b> <br>
 <b> 권한 처리하기 </b> <br>
 <b> 플레이어 전용 / 콘솔 전용 명령어 만들기 </b> <br>
 <b> 메서드 마크 </b> <br>
