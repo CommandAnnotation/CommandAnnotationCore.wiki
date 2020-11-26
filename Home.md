@@ -15,7 +15,7 @@
 <br>
 
 ### 어노테이션 설명
-<b> @MinecraftCommand / @$_ </b> <br>
+<b> [@MinecraftCommand / @$_](https://github.com/milkyway0308/CommandAnnotation/wiki/@MinecraftCommand---@$_) </b> <br>
 <b> @AutoComplete </b> <br>
 <b> @AutoCompleteProvider </b> <br>
 <b> @ApplyClass </b> <br>
