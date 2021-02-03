@@ -6,7 +6,7 @@ CommandAnnotation을 Github Repository로 적용하는 방법을 안내합니다
 #### 2. 레포지토리에 다음과 같이 추가합니다.<br>
 ```gradle
 repositories {
-    ivy {
+    maven {
         url "https://maven.pkg.github.com/milkyway0308/CommandAnnotation"
         credentials {
             username gpr.user
