@@ -17,13 +17,13 @@ repositories {
 #### 3. Select one of these, and write on your build script.
 ```kotlin
 dependencies {
-    // 항상 CommandAnnotation의 최신 빌드를 사용합니다.
-    // CommandAnnotation의 메이저 빌드가 변경될 경우 API가 들어엎어지기 때문에 위험하지만, 항상 최신 버전을 가져올 수 있습니다.
+    // Always use lastest version of CommandAnnotation.
+    // It is dangerous if CommandAnnotation's major build is changed, but always get lastest version.
     compileOnly("skywolf46:commandannotation:latest.release") {
         isChanging = true
         isTransitive = false
     }
-    // CommandAnnotation 2 빌드의 가장 마지막 빌드를 가져옵니다.
+    // Use lastest version of CommandAnnotation 2.
     compileOnly("skywolf46:commandannotation:2+") {
         isChanging = true
         isTransitive = false
