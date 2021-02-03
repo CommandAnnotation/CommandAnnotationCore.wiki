@@ -3,7 +3,7 @@ This page informs how to apply CommandAnnotation to your project. <br>
 If you follow these steps, you can apply CommandAnnotation on github repository to your project with <b>Kotlin Build Script</b> .<br>
 
 #### 1. Create a project with Kotlin build script. <br>
-#### 2. 레포지토리에 다음과 같이 추가합니다.<br>
+#### 2. Add repository to your project.<br>
 ```kotlin
 repositories {
     maven("https://maven.pkg.github.com/milkyway0308/CommandAnnotation") {
