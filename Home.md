@@ -2,4 +2,4 @@
 Please select your language.
 
 - [English Wiki]()
-- [한국어 위키]()
+- [한국어 위키](https://github.com/milkyway0308/CommandAnnotation/wiki/CommandAnnotation-%EC%9C%84%ED%82%A4)
