@@ -34,7 +34,7 @@ dependencies {
 #### 4. Create <b>gradle.properties</b> to project root. Replace <> wrapped item to your content.<br>
 ####    If you don't know how to make github token, [see here]().
 ```kotlin
-github.username=<Github ID>
-github.token=<Github Token>
+gpr.username=<Github ID>
+gpr.token=<Github Token>
 ```
 #### 5. Reload project. If lastest build applied to your project, it's done.
