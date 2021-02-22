@@ -18,7 +18,7 @@
 <b> [@MinecraftCommand / @$_](https://github.com/milkyway0308/CommandAnnotation/wiki/@MinecraftCommand---@$_) </b> <br>
 <b> [@AutoComplete](https://github.com/milkyway0308/CommandAnnotation/wiki/@AutoComplete) </b> <br>
 <b> [@AutoCompleteProvider](https://github.com/milkyway0308/CommandAnnotation/wiki/@AutoCompleteProvider) </b> <br>
-<b> @ApplyClass </b> <br>
+<b> [@ApplyClass](https://github.com/milkyway0308/CommandAnnotation/wiki/@AutoCompleteProvider) </b> <br>
 <b> @ApplyGlobal </b> <br>
 <b> @Mark </b> <br>
 <b> @Redirect </b> <br>
