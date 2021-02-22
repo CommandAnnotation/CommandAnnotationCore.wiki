@@ -23,8 +23,8 @@
 <b> @Mark </b> <br>
 <b> @Redirect </b> <br>
 <b> @ExceptHandler </b> <br>
-<b> @NonPlayerOnly <i>(WIP) </b> <br>
-<b> @PlayerOnly <i>(WIP) </b> <br>
-<b> @OperatorOnly <i>(WIP) </b> <br>
-<b> @PermissionHandler <i>(WIP) </b> <br>
-<b> @PermissionFallback <i>(WIP) </b> <br>
+<b> @NonPlayerOnly <br>
+<b> @PlayerOnly <br>
+<b> @OperatorOnly <br>
+<b> @PermissionHandler <br>
+<b> @PermissionFallback <br>
