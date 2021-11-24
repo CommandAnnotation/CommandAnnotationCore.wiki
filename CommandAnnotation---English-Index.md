@@ -1,0 +1,23 @@
+- [Introduction]()
+    - [About CommandAnnotation]()
+    - [Supported framework]()
+- [Installation]()
+    - [IDE]()
+        - [Java / Kotlin]()
+            - [Gradle]()
+            - [Kotlin script]()
+            - [Maven]()
+    - [Minecraft Server]()
+        - [Bukkit]()
+            - [Manual]()
+            - [Dependencies]()
+- [Usage]()
+  - [Tutorial]()
+  - [Adding command]()
+  - [Register custom condition / auto completer]()
+<details>
+  <summary>
+   <link href = "test"> Docs </link>
+  </summary>
+</details>
+
