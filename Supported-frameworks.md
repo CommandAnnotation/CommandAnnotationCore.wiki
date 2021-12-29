@@ -6,6 +6,5 @@
 |       Minecraft (CatServer)       |      Any       |         All        |
 |       Minecraft (Sponge)          |      Any       |  Not supported yet |
 |          Java Stream IO           |      Any       |  Not supported yet |
-<br>
 
 [<── Return to index](https://github.com/milkyway0308/CommandAnnotation/wiki/CommandAnnotation---English-Index)
