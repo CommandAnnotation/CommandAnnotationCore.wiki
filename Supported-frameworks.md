@@ -1,4 +1,4 @@
-## Supported framework
+## Supported frameworks
 |             Framework             |     Version    |      CA Version    |
 | :-------------------------------: | :------------: | :----------------: |
 |         Minecraft (Bukkit)        |     <= 1.12    |         All        |
