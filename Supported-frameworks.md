@@ -8,3 +8,4 @@
 |          Java Stream IO           |      Any       |  Not supported yet |
 <br>
 
+[<── Return to index](https://github.com/milkyway0308/CommandAnnotation/wiki/CommandAnnotation---English-Index)
