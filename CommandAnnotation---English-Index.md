@@ -1,6 +1,6 @@
 - [Introduction]()
     - [About CommandAnnotation](https://github.com/milkyway0308/CommandAnnotation/wiki/About-CommandAnnotation)
-    - [Supported framework]()
+    - [Supported framework](https://github.com/milkyway0308/CommandAnnotation/wiki/Supported-frameworks)
 - [Installation]()
     - [IDE]()
         - [Java / Kotlin]()
